@@ -1,0 +1,72 @@
+.logo{
+    font-size:2.5rem;
+    font-weight: bold;
+    background: linear-gradient(135deg, #a78bfa, #60a5fa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.tagline{
+    font-size:0.9rem;
+    color:#6b7280;
+    letter-spacing: 1px;
+}
+*{
+    margin :0;
+    padding : 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #0a0a0f;
+    color:#ffffff;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container{
+    text-align: center;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    gap: 24px;
+}
+.timer-circle{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    border:4px solid #a78bfa;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    box-shadow: 0 0 30px #a78bfa50;
+}
+.timer{
+    font: size 3rem;
+    font-weight:700;
+    color:#ffffff;
+    letter-spacing:2px;
+}
+.stats{
+    display:flex;
+    gap:32px;
+    font-size:1rem;
+    color:#a78bfa;
+    letter-spacing:1px;
+}
+.start-btn{
+    padding: 14px 40px;
+    font-size:1rem;
+    font-weight:700;
+    color:#ffffff;
+    background: linear-gradient(135deg, #a78bfa, #60a5fa);
+    border:none;
+    border-radius:50px;
+    cursor:pointer;
+    letter-spacing:1px
+    box-shadow: 0 0 20px #a78bfa50;
+}
+.start-btn:hover{
+    transform: scale(1.05);
+    transition: 0.3s ease;
+}
